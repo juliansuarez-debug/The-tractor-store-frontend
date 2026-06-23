@@ -1,0 +1,9 @@
+{
+  "name": "mfe-decide",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "packages/mfe-decide/src",
+  "prefix": "decide",
+  "tags": ["scope:mfe", "domain:decide"],
+  "targets": {}
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ts-design-system",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "packages/ts-design-system/src",
+  "prefix": "tractor",
+  "tags": ["scope:shared", "type:ui"],
+  "targets": {}
+}

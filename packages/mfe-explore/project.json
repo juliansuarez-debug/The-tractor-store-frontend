@@ -1,0 +1,9 @@
+{
+  "name": "mfe-explore",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "packages/mfe-explore/src",
+  "prefix": "explore",
+  "tags": ["scope:mfe", "domain:explore"],
+  "targets": {}
+}
